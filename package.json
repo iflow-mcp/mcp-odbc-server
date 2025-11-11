@@ -1,5 +1,5 @@
 {
-  "name": "mcp-odbc-server",
+  "name": "@iflow-mcp/mcp-odbc-server",
   "version": "1.0.0",
   "description": "",
   "type": "module",

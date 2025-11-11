@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // Import necessary dependencies for the MCP (Model Context Protocol) server implementation
 import { McpServer, ResourceTemplate } from "@modelcontextprotocol/sdk/server/mcp.js";
 // Import transport mechanism for server communication via standard I/O
